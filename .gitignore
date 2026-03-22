@@ -1,0 +1,35 @@
+# Binaries
+/agentspec-deploy
+*.exe
+*.test
+*.out
+
+# Vendor
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.*
+
+# Build output
+dist/
+build/
+
+# Coverage
+coverage.out
+coverage.html
+
+# Go workspace (multi-module development)
+go.work
+go.work.sum
